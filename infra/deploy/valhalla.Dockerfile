@@ -7,7 +7,7 @@ WORKDIR /work
 COPY infra/valhalla/build.sh ./build.sh
 RUN DATA_DIR=/data bash ./build.sh
 
-FROM ghcr.io/valhalla/valhalla-scripted@sha256:f0556eec9720432337024ef3f29a9cb1ccd752f47ac057c58d3122209989d8da
+FROM ghcr.io/valhalla/valhalla-scripted@sha256:3a25135ec6f548812f558310a64accb5667e4b2668352d2d0a307f4c2e8c9f14
 
 COPY --from=mapdata /data/valhalla/andhra-pradesh.osm.pbf /custom_files/andhra-pradesh.osm.pbf
 ENV serve_tiles=True \
